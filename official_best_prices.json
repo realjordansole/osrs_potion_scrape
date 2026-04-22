@@ -1,0 +1,189 @@
+{
+    "Super strength": {
+        "price_4_dose": 3717,
+        "best_method": "4x1_dose",
+        "cost_to_make": 3368,
+        "profit": 342.02,
+        "all_methods": {
+            "4x1_dose": 349,
+            "2x2_dose": 127,
+            "3+1_dose": 138
+        }
+    },
+    "Super attack": {
+        "price_4_dose": 2445,
+        "best_method": "3+1_dose",
+        "cost_to_make": 2392,
+        "profit": 51.94,
+        "all_methods": {
+            "4x1_dose": -15,
+            "2x2_dose": 49,
+            "3+1_dose": 53
+        }
+    },
+    "Prayer potion": {
+        "price_4_dose": 8341,
+        "best_method": "2x2_dose",
+        "cost_to_make": 7962,
+        "profit": 371.42,
+        "all_methods": {
+            "4x1_dose": 117,
+            "2x2_dose": 379,
+            "3+1_dose": 305
+        }
+    },
+    "Super combat": {
+        "price_4_dose": 13852,
+        "best_method": "2x2_dose",
+        "cost_to_make": 13994,
+        "profit": -139.16,
+        "all_methods": {
+            "4x1_dose": -144,
+            "2x2_dose": -142,
+            "3+1_dose": -346
+        }
+    },
+    "Super energy": {
+        "price_4_dose": 3146,
+        "best_method": "3+1_dose",
+        "cost_to_make": 3120,
+        "profit": 25.48,
+        "all_methods": {
+            "4x1_dose": -134,
+            "2x2_dose": -194,
+            "3+1_dose": 26
+        }
+    },
+    "Super restore": {
+        "price_4_dose": 10690,
+        "best_method": "2x2_dose",
+        "cost_to_make": 10230,
+        "profit": 450.8,
+        "all_methods": {
+            "4x1_dose": 2,
+            "2x2_dose": 460,
+            "3+1_dose": 168
+        }
+    },
+    "Superantipoison": {
+        "price_4_dose": 1004,
+        "best_method": "2x2_dose",
+        "cost_to_make": 948,
+        "profit": 54.879999999999995,
+        "all_methods": {
+            "4x1_dose": -596,
+            "2x2_dose": 56,
+            "3+1_dose": -73
+        }
+    },
+    "Battlemage potion": {
+        "price_4_dose": 17992,
+        "best_method": "2x2_dose",
+        "cost_to_make": 14830,
+        "profit": 3098.7599999999998,
+        "all_methods": {
+            "4x1_dose": 1260,
+            "2x2_dose": 3162,
+            "3+1_dose": 863
+        }
+    },
+    "Divine bastion potion": {
+        "price_4_dose": 22800,
+        "best_method": "2x2_dose",
+        "cost_to_make": 22234,
+        "profit": 554.68,
+        "all_methods": {
+            "4x1_dose": -2800,
+            "2x2_dose": 566,
+            "3+1_dose": -1396
+        }
+    },
+    "Divine battlemage potion": {
+        "price_4_dose": 20465,
+        "best_method": "2x2_dose",
+        "cost_to_make": 21170,
+        "profit": -690.9,
+        "all_methods": {
+            "4x1_dose": -2115,
+            "2x2_dose": -705,
+            "3+1_dose": -1468
+        }
+    },
+    "Divine magic potion": {
+        "price_4_dose": 3191,
+        "best_method": "2x2_dose",
+        "cost_to_make": 2160,
+        "profit": 1010.38,
+        "all_methods": {
+            "4x1_dose": 111,
+            "2x2_dose": 1031,
+            "3+1_dose": 487
+        }
+    },
+    "Divine ranging potion": {
+        "price_4_dose": 5731,
+        "best_method": "3+1_dose",
+        "cost_to_make": 6493,
+        "profit": -746.76,
+        "all_methods": {
+            "4x1_dose": -1081,
+            "2x2_dose": -819,
+            "3+1_dose": -762
+        }
+    },
+    "Divine super attack potion": {
+        "price_4_dose": 4279,
+        "best_method": "2x2_dose",
+        "cost_to_make": 3950,
+        "profit": 322.42,
+        "all_methods": {
+            "4x1_dose": 131,
+            "2x2_dose": 329,
+            "3+1_dose": 213
+        }
+    },
+    "Divine super combat potion": {
+        "price_4_dose": 19555,
+        "best_method": "3+1_dose",
+        "cost_to_make": 19147,
+        "profit": 399.84,
+        "all_methods": {
+            "4x1_dose": -341,
+            "2x2_dose": -45,
+            "3+1_dose": 408
+        }
+    },
+    "Divine super defence potion": {
+        "price_4_dose": 6048,
+        "best_method": "2x2_dose",
+        "cost_to_make": 6400,
+        "profit": -344.96,
+        "all_methods": {
+            "4x1_dose": -3844,
+            "2x2_dose": -352,
+            "3+1_dose": -585
+        }
+    },
+    "Ranging potion": {
+        "price_4_dose": 2645,
+        "best_method": "4x1_dose",
+        "cost_to_make": 1984,
+        "profit": 647.78,
+        "all_methods": {
+            "4x1_dose": 661,
+            "2x2_dose": -747,
+            "3+1_dose": 252
+        }
+    },
+    "Stamina potion": {
+        "price_4_dose": 4680,
+        "best_method": "4x1_dose",
+        "cost_to_make": 4764,
+        "profit": -82.32,
+        "all_methods": {
+            "4x1_dose": -84,
+            "2x2_dose": -220,
+            "3+1_dose": -177
+        }
+    }
+}
