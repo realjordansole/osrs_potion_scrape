@@ -2,6 +2,9 @@ import requests
 import json
 import time
 import os
+from colorama import Fore, Style, init
+
+
 
 MAKE_REQUEST=False
 MAKE_LATEST_REQUEST=True
@@ -181,6 +184,7 @@ def compute_decant_profit(price_file, output_file):
         json.dump(result, f, indent=4)
 
 def print_top_5_profits(profit_file):
+    init()
     with open(profit_file, 'r') as f:
         data = json.load(f)
 
@@ -191,15 +195,15 @@ def print_top_5_profits(profit_file):
     items.sort(key=lambda x: x[1]["profit"], reverse=True)
 
     # Take top 5
-    top_5 = items[:5]
+    top_5 = items[:8]
 
     # Print cleanly
     for i, (potion, info) in enumerate(top_5, start=1):
         print(f"{i}. {potion}")
-        print(f"   Profit: {info['profit']}")
+        print(f"   Profit: {info['profit']} (Double Check With Flipping Utlilities Plugin)")
         print(f"   Method: {info['best_method']}")
         print(f"   Cost to make: {info['cost_to_make']}")
-        print(f"   4-dose price: {info['price_4_dose']}")
+        print(Fore.LIGHTMAGENTA_EX + f"   4-dose price: {info['price_4_dose']}" + Style.RESET_ALL)
         print()
 
 if __name__ == "__main__":
@@ -208,8 +212,7 @@ if __name__ == "__main__":
     user_agent= "discord: RoachStomper | Obtaining Potion Prices"
     
     interest_list = ["Super strength", "Super attack", "Prayer potion", "Super combat", "Super energy",
-                    "Super restore", "Superantipoison", "Battlemage potion", "Divine bastion potion", "Divine battlemage potion",
-                    "Divine magic potion", "Divine ranging potion", "Divine super attack potion", "Divine super combat potion",
+                    "Super restore", "Superantipoison", "Divine magic potion", "Divine ranging potion", "Divine super combat potion",
                     "Divine super combat potion", "Divine super defence potion", "Ranging potion","Stamina potion"]
 
     # If need to grab new potion ids
