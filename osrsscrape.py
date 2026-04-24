@@ -1,6 +1,5 @@
-import requests
-import json
 import time
+import os
 from json_utils.json_file_utils import *
 from json_utils.fetch_http_get_json import *
 from potions.potion_utils import *
@@ -17,7 +16,7 @@ if __name__ == "__main__":
                     "Divine super combat potion", "Divine super defence potion", "Ranging potion","Stamina potion"]
 
     # If need to grab new potion ids
-    if MAKE_REQUEST:
+    if not os.path.isfile(MAPPING_RESPONSE_FILE):
         fetch_data(mapping_url, user_agent, MAPPING_RESPONSE_FILE)
         # sleep to allow file to close in time
         time.sleep(4)

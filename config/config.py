@@ -1,8 +1,4 @@
 
-
-
-
-MAKE_REQUEST=False
 MAKE_LATEST_REQUEST=True
 ID_FILES='json/osrs_potion_id.json'
 MAPPING_RESPONSE_FILE="json/mapping_response.json"
