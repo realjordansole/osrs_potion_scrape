@@ -1,7 +1,6 @@
 import json
-from colorama import Fore, Style, init
+from rich import print
 
-json_path="json/"
 
 def enrich_with_prices(potion_file, price_file, output_file):
     # Load potion data
@@ -92,6 +91,7 @@ def compute_decant_profit(price_file, output_file):
             "best_method": best_method,
             "cost_to_make": strategies[best_method],
             "profit": best_profit,
+            "costs":  f"1: {p1} 2: {p2} 3: {p3} 4: {p4}",
             "all_methods": {
                 method: p4 - cost for method, cost in strategies.items()
             }
@@ -103,24 +103,22 @@ def compute_decant_profit(price_file, output_file):
 
         
 def print_top_5_profits(profit_file):
-    init()
     with open(profit_file, 'r') as f:
         data = json.load(f)
 
-    # Convert to list of (potion, profit_data)
-    items = list(data.items())
-
     # Sort by profit descending
-    items.sort(key=lambda x: x[1]["profit"], reverse=True)
+    items = sorted(data.items(), key=lambda x: x[1].get("profit", 0), reverse=True)
 
     # Take top 5
-    top_5 = items[:8]
+    top_5 = items[:5]
 
     # Print cleanly
     for i, (potion, info) in enumerate(top_5, start=1):
         print(f"{i}. {potion}")
-        print(f"   Profit: {info['profit']} (Double Check With Flipping Utlilities Plugin)")
-        print(f"   Method: {info['best_method']}")
-        print(f"   Cost to make: {info['cost_to_make']}")
-        print(Fore.LIGHTMAGENTA_EX + f"   4-dose price: {info['price_4_dose']}" + Style.RESET_ALL)
+        print("   [bold yellow](Double Check With Flipping Utilities Plugin)[/bold yellow]")
+        print(f"   [bold green]Profit: {info.get('profit', 0)}[/bold green]")
+        print(f"   [bold red]Method: {info.get('best_method', 'N/A')}[/bold red]")
+        print(f"   Cost to make: {info.get('cost_to_make', 'N/A')}")
+        print(f"   [bold magenta]Cost per serving: {info.get('costs', 'N/A')}[/bold magenta]")
+        print(f"   [bold magenta]4-dose price: {info.get('price_4_dose', 'N/A')}[/bold magenta]")
         print()

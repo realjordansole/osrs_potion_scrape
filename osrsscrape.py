@@ -13,7 +13,7 @@ if __name__ == "__main__":
     
     interest_list = ["Super strength", "Super attack", "Prayer potion", "Super combat", "Super energy",
                     "Super restore", "Superantipoison", "Divine magic potion", "Divine ranging potion", "Divine super combat potion",
-                    "Divine super combat potion", "Divine super defence potion", "Ranging potion","Stamina potion"]
+                    "Divine super combat potion", "Divine super defence potion", "Ranging potion","Stamina potion", "Bastion potion"]
 
     # If need to grab new potion ids
     if not os.path.isfile(MAPPING_RESPONSE_FILE):
